@@ -1,0 +1,30 @@
+# macOS / Windows system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs and temporary files
+*.log
+*.tmp
+tmp/
+.tmp/
+
+# Dependencies / build outputs (not used by this zero-dependency project)
+node_modules/
+dist/
+build/
+
+# Local environment / secrets
+.env
+.env.*
+*.pem
+*.key
