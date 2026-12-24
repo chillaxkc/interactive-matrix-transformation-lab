@@ -4,9 +4,25 @@
 
 原生 **HTML5 · CSS3 · JavaScript · Canvas** 实现的交互式线性代数学习工具。无前端框架、无第三方数学库、无构建步骤，直接打开 [`index.html`](index.html) 即可运行。
 
-![桌面端界面预览](docs/preview-desktop.png)
+## 灵感来源
 
-## 预览
+本项目灵感来自 **XiangHe0411（@xianghe_0411）** 发布在 X 的猫咪线性代数动画：
+
+> 灵感来源：参考视频《9 秒钟，一只猫带你速通线性代数》，作者 XiangHe0411（@xianghe_0411），链接 <https://x.com/xianghe_0411>（作者 X 主页，帖子发布于 2026-12-23）。
+
+<p>
+  <img src="pic/reference-post.png" width="300" alt="灵感来源：XiangHe0411 的 X 帖子截图（2026-12-23）">
+</p>
+
+![参考动画：一只猫带你速通线性代数](pic/matrix_transform_cat.gif)
+
+> 说明：以上帖子截图与 GIF 仅用于标注灵感来源，版权归原作者 XiangHe0411 所有，不属于本项目 MIT 许可证的授权范围；本项目的网页实现为独立编写的原生 Canvas 版本，未复用原作者的代码或动画素材。如原作者对引用有异议，可联系移除。
+
+## 项目预览
+
+### 桌面端
+
+![桌面端界面预览](docs/preview-desktop.png)
 
 ### 矩阵组合实验室
 
@@ -122,10 +138,13 @@ M = [a  b  tx]        P' = M × P
 ├── canvas-renderer.js              # Canvas 渲染器：坐标系、网格、图形与幽灵轮廓
 ├── animation.js                    # 动画控制器：时间推进、缓动、暂停与恢复
 ├── main.js                         # UI 状态、事件处理、单步实验与组合实验逻辑
-├── docs/                           # README 预览截图
+├── docs/                           # 项目预览截图
 │   ├── preview-desktop.png
 │   ├── preview-composition.png
 │   └── preview-mobile.png
+├── pic/                            # 灵感来源帖子截图与参考 GIF（版权归原作者所有）
+│   ├── reference-post.png
+│   └── matrix_transform_cat.gif
 ├── .qoder/
 │   └── agents/
 │       └── matrix-lab-builder.md   # Qoder 项目级开发 Agent 定义（可选，不影响网页运行）
@@ -174,6 +193,8 @@ M = [a  b  tx]        P' = M × P
 
 ## License
 
-本项目基于 [MIT License](LICENSE) 开源。
+本项目代码与原创文档基于 [MIT License](LICENSE) 开源。
 
-Copyright (c) 2026 kuncai110
+Copyright (c) 2026 chillaxkun
+
+`pic/` 目录中的帖子截图与参考 GIF 仅用于标注灵感来源，版权归原作者 XiangHe0411 所有，不在 MIT License 的授权范围内。
